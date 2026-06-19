@@ -1,0 +1,87 @@
+# ============================================================================
+# AirToxX Backend - Python Dependencies
+# Updated based on actual code usage analysis
+# Python 3.14 Compatible Versions
+# ============================================================================
+
+# Core Framework
+Django>=4.2.7,<5.0
+djangorestframework>=3.14.0,<4.0
+
+# MongoDB Integration
+# Note: bson module is included with pymongo, no separate installation needed
+# Using latest versions compatible with Python 3.14
+pymongo==4.17.0
+mongoengine==0.29.3
+
+# Environment & Configuration
+python-dotenv>=1.0.0,<2.0
+PyJWT>=2.8.0,<3.0
+bcrypt>=4.1.0,<5.0
+
+# CORS Support
+django-cors-headers>=4.3.1,<5.0
+
+# Static Files & Deployment
+whitenoise>=6.6.0,<7.0
+gunicorn>=21.2.0,<22.0
+
+# Machine Learning & Data Processing
+# Note: These require C compilation - ensure Visual C++ Build Tools installed
+xgboost>=2.0.3,<3.0
+scikit-learn>=1.6.1,<2.0
+networkx
+numpy>=2.2.3,<3.0
+joblib>=1.4.2,<2.0
+
+# Fuzzy Logic AQI Prediction
+scikit-fuzzy>=0.5.0,<1.0
+
+# Task Scheduling
+apscheduler>=3.10.4,<4.0
+
+# ============================================================================
+# Optional Dependencies (Uncomment if needed)
+# ============================================================================
+
+# Email Notifications (SendGrid)
+# sendgrid==6.11.0
+
+# Background Tasks & Caching
+# celery==5.3.4
+# redis==5.0.1
+
+# Data Analysis (if needed for advanced reporting)
+# pandas==2.0.3
+
+# ============================================================================
+# Development Dependencies (Optional)
+# ============================================================================
+# pytest==7.4.3
+# pytest-django==4.7.0
+# factory-boy==3.3.0
+# coverage==7.3.2
+# black==23.11.0
+# flake8==6.1.0
+# drf-spectacular==0.26.5  # API documentation
+
+# ============================================================================
+# INSTALLATION INSTRUCTIONS
+# ============================================================================
+# 
+# For Windows (PowerShell):
+#   cd d:\Development\airtox\Airtox\airtoxx-backend
+#   .\venv\Scripts\python.exe -m pip install -r requirements.txt
+#
+# If you encounter compilation errors (scikit-learn, xgboost):
+#   1. Install Microsoft Visual C++ Build Tools:
+#      https://visualstudio.microsoft.com/visual-cpp-build-tools/
+#   2. Select "C++ build tools" workload
+#   3. Restart and try installation again
+#
+# Alternative: Use pre-built wheels (recommended for Python 3.14):
+#   .\venv\Scripts\python.exe -m pip install --only-binary :all: -r requirements.txt
+#
+# To verify installation:
+#   .\venv\Scripts\python.exe -m pip list
+#   .\venv\Scripts\python.exe manage.py check
